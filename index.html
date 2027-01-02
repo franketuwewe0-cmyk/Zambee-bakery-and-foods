@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Dancing+Script:wght@600;700&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
- 
+
 <style>
   :root{
     --cream:#FFF8EC;
@@ -27,7 +27,7 @@
     --radius-l:22px;
     --ease:cubic-bezier(.22,1,.36,1);
   }
- 
+
   *{box-sizing:border-box;}
   html{scroll-behavior:smooth;}
   body{
@@ -39,24 +39,24 @@
   a{color:inherit;text-decoration:none;}
   button{font-family:inherit;cursor:pointer;}
   h1,h2,h3,.serif{font-family:'Fraunces',serif;}
- 
+
   .wrap{max-width:1200px;margin:0 auto;padding:0 26px;}
   @media(min-width:768px){.wrap{padding:0 48px;}}
- 
+
   .eyebrow{
     font-size:11px;letter-spacing:0.3em;text-transform:uppercase;color:var(--gold-deep);
     font-weight:700;display:inline-flex;align-items:center;gap:12px;
   }
   .eyebrow::before{content:'';width:22px;height:2px;border-radius:2px;background:var(--green);}
- 
+
   .section-head{margin-bottom:50px;text-align:center;}
   .section-head.left{text-align:left;}
   .section-head h2{font-size:clamp(28px,4vw,44px);font-weight:600;color:var(--dark);margin:12px 0 0;letter-spacing:-0.01em;}
   .section-head p.lede{color:var(--dark-soft);max-width:520px;margin:14px auto 0;font-size:15px;line-height:1.6;}
   .section-head.left p.lede{margin:14px 0 0;}
- 
+
   section{position:relative;padding:96px 0;}
- 
+
   .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease);}
   .reveal.in{opacity:1;transform:translateY(0);}
   .reveal-stag > *{opacity:0;transform:translateY(20px);transition:opacity .65s var(--ease),transform .65s var(--ease);}
@@ -69,12 +69,12 @@
   .reveal-stag.in > *:nth-child(6){transition-delay:.32s}
   .reveal-stag.in > *:nth-child(7){transition-delay:.38s}
   .reveal-stag.in > *:nth-child(8){transition-delay:.44s}
- 
+
   @media (prefers-reduced-motion: reduce){
     .reveal,.reveal-stag > *{opacity:1 !important;transform:none !important;transition:none !important;}
     html{scroll-behavior:auto;}
   }
- 
+
   /* SCALLOP SIGNATURE ELEMENT */
   .scallop{
     height:30px;width:100%;
@@ -86,7 +86,7 @@
   }
   .scallop-cream{background:var(--cream);}
   .scallop-dark{background:var(--dark);}
- 
+
   /* BUTTONS */
   .btn{
     display:inline-flex;align-items:center;justify-content:center;gap:9px;
@@ -100,7 +100,7 @@
   .btn-green:hover{background:var(--green-deep);transform:translateY(-2px);box-shadow:0 14px 30px -10px rgba(47,107,75,0.5);}
   .btn-ghost{border-color:var(--line-strong);color:var(--dark);background:transparent;}
   .btn-ghost:hover{background:rgba(31,61,46,0.05);border-color:var(--dark-soft);transform:translateY(-2px);}
- 
+
   /* NAV */
   header{
     position:fixed;top:0;left:0;right:0;z-index:1000;padding:14px 0;
@@ -110,7 +110,7 @@
   .nav-row{display:flex;align-items:center;justify-content:space-between;}
   .wordmark{font-family:'Fraunces',serif;font-size:21px;font-weight:600;color:var(--dark);display:inline-flex;align-items:center;gap:11px;letter-spacing:0.01em;}
   .wordmark img{width:40px;height:40px;border-radius:50%;object-fit:cover;border:1px solid var(--line-strong);flex:0 0 auto;background:#fff;}
- 
+
   /* LOGO LOCKUP (hat icon + script name + caps subtitle) */
   .logo-lockup{display:inline-flex;flex-direction:column;align-items:center;text-align:center;line-height:1;}
   .logo-lockup .brand-logo{margin-bottom:2px;}
@@ -135,14 +135,14 @@
   .nav-links a:hover::after{width:100%;}
   .nav-cta{display:none;}
   @media(min-width:960px){.nav-cta{display:inline-flex;}}
- 
+
   .burger{display:flex;flex-direction:column;gap:5px;width:26px;background:none;border:none;padding:4px;}
   @media(min-width:960px){.burger{display:none;}}
   .burger span{height:2px;width:100%;border-radius:2px;background:var(--dark);transition:transform .35s var(--ease),opacity .35s ease;}
   .burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
   .burger.open span:nth-child(2){opacity:0;}
   .burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
- 
+
   .mobile-menu{
     position:fixed;inset:0;background:rgba(255,248,236,0.98);backdrop-filter:blur(16px);z-index:999;
     display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;
@@ -156,7 +156,7 @@
   .mobile-menu.open a:nth-child(3){transition-delay:.20s}
   .mobile-menu.open a:nth-child(4){transition-delay:.26s}
   .mobile-menu.open a:nth-child(5){transition-delay:.32s}
- 
+
   /* HERO */
   .hero{
     position:relative;min-height:88svh;display:flex;align-items:center;overflow:hidden;padding-top:100px;
@@ -170,7 +170,7 @@
   .hero-copy h1{font-size:clamp(34px,5.4vw,54px);line-height:1.1;font-weight:600;margin:0 0 18px;letter-spacing:-0.01em;}
   .hero-copy h1 .script{display:block;font-style:italic;font-weight:500;color:var(--gold-deep);font-size:0.55em;margin-bottom:4px;}
   .hero-copy p.sub{font-size:15.5px;color:var(--dark-soft);max-width:440px;margin:0 0 26px;line-height:1.65;}
- 
+
   .feature-row{display:flex;gap:22px;flex-wrap:wrap;margin-bottom:32px;}
   .feature-item{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;width:76px;}
   .feature-icon{
@@ -179,9 +179,9 @@
   }
   .feature-icon svg{width:22px;height:22px;}
   .feature-item span{font-size:11px;color:var(--dark-soft);font-weight:500;line-height:1.3;}
- 
+
   .hero-ctas{display:flex;gap:14px;flex-wrap:wrap;}
- 
+
   .hero-visual{position:relative;display:flex;align-items:center;justify-content:center;}
   .hero-collage{position:relative;width:100%;max-width:440px;aspect-ratio:1/1;}
   .collage-photo{
@@ -201,7 +201,7 @@
     box-shadow:var(--shadow);z-index:2;border:6px solid var(--cream);
   }
   .collage-logo img{width:100%;height:100%;object-fit:cover;}
- 
+
   /* TRUST STRIP */
   .trust-strip{background:var(--dark);padding:30px 0;}
   .trust-row{display:flex;flex-wrap:wrap;justify-content:center;gap:34px;}
@@ -211,7 +211,7 @@
     display:flex;align-items:center;justify-content:center;flex:0 0 auto;
   }
   .trust-icon svg{width:16px;height:16px;}
- 
+
   /* MENU */
   .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:44px;justify-content:center;}
   .tab-btn{
@@ -220,11 +220,11 @@
   }
   .tab-btn:hover{color:var(--dark);border-color:var(--dark-soft);}
   .tab-btn.active{background:var(--dark);border-color:var(--dark);color:var(--cream);font-weight:600;}
- 
+
   .menu-grid{display:grid;grid-template-columns:1fr;gap:24px;}
   @media(min-width:640px){.menu-grid{grid-template-columns:repeat(2,1fr);}}
   @media(min-width:1000px){.menu-grid{grid-template-columns:repeat(4,1fr);}}
- 
+
   .item-card{
     background:#fff;border:1px solid var(--line);border-radius:var(--radius-l);overflow:hidden;
     transition:transform .5s var(--ease),box-shadow .5s var(--ease);display:flex;flex-direction:column;
@@ -241,14 +241,14 @@
     background:var(--gold);color:#fff;font-size:12.5px;font-weight:700;padding:5px 13px;border-radius:999px;
   }
   .pack-note{font-size:11px;color:var(--dark-soft);}
- 
+
   .note-card{
     margin-top:36px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:space-between;
     background:var(--dark);color:var(--cream);border-radius:var(--radius-l);padding:26px 30px;
   }
   .note-card p{margin:0;font-size:14.5px;max-width:460px;}
   .note-card strong{color:var(--gold);}
- 
+
   /* ABOUT */
   .about-grid{display:grid;grid-template-columns:1fr;gap:44px;align-items:start;}
   @media(min-width:900px){.about-grid{grid-template-columns:1fr 1fr;}}
@@ -256,7 +256,7 @@
   .about-copy h2{font-size:clamp(24px,3vw,32px);font-weight:600;font-style:italic;margin:0 0 18px;color:var(--dark);}
   .about-copy p{color:var(--dark-soft);line-height:1.75;font-size:14.5px;margin:0 0 16px;}
   .about-copy .tagline{font-family:'Fraunces',serif;font-style:italic;color:var(--gold-deep);font-size:17px;margin-top:8px;}
- 
+
   .about-features{display:flex;flex-direction:column;gap:22px;margin-bottom:26px;}
   .about-feature{display:flex;gap:14px;align-items:flex-start;}
   .about-feature .icn{
@@ -266,13 +266,13 @@
   .about-feature .icn svg{width:18px;height:18px;}
   .about-feature strong{display:block;font-size:14.5px;color:var(--dark);margin-bottom:2px;}
   .about-feature span{font-size:13px;color:var(--dark-soft);}
- 
+
   .thanks-note{
     background:var(--cream-2);border:1px solid var(--line);border-radius:var(--radius-l);
     padding:24px 26px;text-align:center;
   }
   .thanks-note p{font-family:'Fraunces',serif;font-style:italic;color:var(--dark);font-size:16px;margin:0;line-height:1.5;}
- 
+
   /* ORDER */
   .order-card{
     background:var(--cream-2);border:1px solid var(--line);border-radius:var(--radius-l);padding:44px;
@@ -290,7 +290,7 @@
   .order-cta{display:flex;flex-direction:column;justify-content:center;gap:16px;text-align:center;}
   .order-cta h3{font-size:22px;font-weight:600;margin:0;}
   .order-cta p{color:var(--dark-soft);font-size:14px;margin:0;line-height:1.6;}
- 
+
   /* FOOTER */
   footer{background:var(--dark);color:var(--cream);padding-top:0;}
   .foot-inner{padding:70px 0 0;}
@@ -311,7 +311,7 @@
 </style>
 </head>
 <body>
- 
+
 <!-- NAV -->
 <header id="siteHeader">
   <div class="wrap nav-row">
@@ -334,7 +334,7 @@
     </div>
   </div>
 </header>
- 
+
 <div class="mobile-menu" id="mobileMenu">
   <a href="#top">Home</a>
   <a href="#about">About</a>
@@ -342,9 +342,9 @@
   <a href="#order">Order</a>
   <a href="#contact">Contact</a>
 </div>
- 
+
 <main id="top">
- 
+
   <!-- HERO -->
   <section class="hero">
     <div class="hero-blob b1"></div>
@@ -353,7 +353,7 @@
       <div class="hero-copy reveal">
         <h1><span class="script">Welcome to</span>Zambee Foods &amp; Bakery</h1>
         <p class="sub">Freshly baked treats, rich cakes, and sweet drinks — all made fresh, all in one place.</p>
- 
+
         <div class="feature-row">
           <div class="feature-item">
             <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12a8 8 0 0 1 16 0"/><path d="M4 12h16v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/></svg></div>
@@ -372,7 +372,7 @@
             <span>Fresh Snacks</span>
           </div>
         </div>
- 
+
         <div class="hero-ctas">
           <a href="https://wa.me/2349022758497" target="_blank" rel="noopener" class="btn btn-gold">Order Now →</a>
           <a href="#menu" class="btn btn-ghost">View Products</a>
@@ -381,15 +381,15 @@
       <div class="hero-visual reveal">
         <div class="hero-collage">
           <div class="collage-photo p1"><img src="https://i.postimg.cc/x8Y627jh/image.png" alt="Zambee milkshake"></div>
-          <div class="collage-photo p2"><img src="https://i.postimg.cc/Y0mS3M2V/Screenshot-2026-1227-020056.png" alt="Zambee chocolate bread rolls"></div>
+          <div class="collage-photo p2"><img src="https://i.postimg.cc/xCHBdtqr/Screenshot-2026-1227-020056.png" alt="Zambee chocolate bread rolls"></div>
           <div class="collage-photo p3"><img src="https://i.postimg.cc/PrH5gMWy/image.png" alt="Zambee chocolate ice cream with toppings"></div>
           <div class="collage-photo p4"><img src="https://i.postimg.cc/BnX9k8Vv/image.png" alt="Zambee oreos ice cream"></div>
-          <div class="collage-logo"><img src="https://i.postimg.cc/Xv1WrmKT/Screenshot-2026-1227-020045.png" alt="Zambee banana bread"></div>
+          <div class="collage-logo"><img src="https://i.postimg.cc/3r1nFsMQ/Screenshot-2026-1227-020045.png" alt="Zambee banana bread"></div>
         </div>
       </div>
     </div>
   </section>
- 
+
   <!-- TRUST STRIP -->
   <div class="trust-strip">
     <div class="wrap trust-row">
@@ -407,7 +407,7 @@
       </div>
     </div>
   </div>
- 
+
   <!-- MENU -->
   <section id="menu">
     <div class="wrap">
@@ -416,18 +416,18 @@
         <h2>Freshly Made, Just for You</h2>
         <p class="lede">From fresh-baked breads to cold, creamy treats, we have something for everyone.</p>
       </div>
- 
+
       <div class="menu-grid reveal-stag" id="menuGrid"></div>
- 
+
       <div class="note-card reveal">
         <p>Don't see what you're craving? <strong>Custom orders welcome</strong> — message us with your flavor, size, and date.</p>
         <a href="https://wa.me/2349022758497" target="_blank" rel="noopener" class="btn btn-gold">Order Now</a>
       </div>
     </div>
   </section>
- 
+
   <div class="scallop scallop-cream"></div>
- 
+
   <!-- ABOUT -->
   <section id="about" style="background:var(--cream-2);">
     <div class="wrap">
@@ -460,9 +460,9 @@
       </div>
     </div>
   </section>
- 
+
   <div class="scallop scallop-dark" style="transform:scaleY(-1);"></div>
- 
+
   <!-- ORDER -->
   <section id="order" style="background:var(--dark);color:var(--cream);">
     <div class="wrap">
@@ -470,7 +470,7 @@
         <span class="eyebrow" style="color:var(--gold);justify-content:center;">How To Order</span>
         <h2 style="color:var(--cream);">Get Your Order Started</h2>
       </div>
- 
+
       <div class="order-card reveal">
         <ol class="order-steps">
           <li><span class="step-num">1</span><div><strong>Message us</strong><span>Send a message with what you'd like and how many.</span></div></li>
@@ -483,13 +483,20 @@
           <a href="https://wa.me/2349022758497" target="_blank" rel="noopener" class="btn btn-green" style="align-self:center;">Message Us on WhatsApp</a>
         </div>
       </div>
+      <!-- ORDER RULES: example values, confirm with aunty before sharing -->
+      <div class="reveal" style="margin-top:28px;border:1px solid var(--gold);border-radius:var(--radius-l);padding:24px 26px;line-height:1.8;font-size:14px;">
+        <h3 style="margin:0 0 8px;color:var(--gold);">Before You Order</h3>
+        <strong>Notice:</strong> Please order at least 2 days ahead.<br>
+        <strong>Deposit:</strong> Pay half before we bake, and the rest when you get your order.<br>
+        <strong>Delivery:</strong> Pick-up is free. Delivery costs extra, depending on your area.
+      </div>
     </div>
   </section>
- 
+
   <div class="scallop scallop-cream"></div>
- 
+
 </main>
- 
+
 <!-- FOOTER -->
 <footer id="contact">
   <div class="wrap foot-inner">
@@ -503,7 +510,7 @@
         </a>
         <p>Freshly baked snacks, cakes, and sweet treats — made with love, one batch at a time.</p>
       </div>
- 
+
       <div class="foot-col">
         <h4>Follow Us</h4>
         <div class="soc-row">
@@ -512,7 +519,7 @@
           <a href="https://www.tiktok.com/@ZambeeFoods" target="_blank" rel="noopener" class="soc" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 3h3c.2 1.9 1.5 3.4 3.4 3.7v3c-1.3 0-2.5-.4-3.4-1.1v6.6a5.2 5.2 0 1 1-5.2-5.2c.2 0 .4 0 .6.1v3.1a2.2 2.2 0 1 0 1.6 2.1V3z"/></svg></a>
         </div>
       </div>
- 
+
       <div class="foot-col">
         <h4>Reach Us</h4>
         <a href="tel:+2349022758497" class="contact-line">
@@ -525,21 +532,21 @@
         </a>
       </div>
     </div>
- 
+
     <div class="bottom-bar">
       <span>© 2026 Zambee Foods and Bakery. All Rights Reserved.</span>
       <span class="foot-tagline">Fresh Treats, Happy Moments</span>
     </div>
   </div>
 </footer>
- 
+
 <script>
 (function(){
   const header = document.getElementById('siteHeader');
   const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 40);
   onScroll();
   window.addEventListener('scroll', onScroll, {passive:true});
- 
+
   const burger = document.getElementById('burgerBtn');
   const mobileMenu = document.getElementById('mobileMenu');
   burger.addEventListener('click', () => {
@@ -553,26 +560,27 @@
     burger.classList.remove('open');
     document.body.style.overflow = '';
   }));
- 
+
   const revealEls = document.querySelectorAll('.reveal, .reveal-stag');
   const io = new IntersectionObserver((entries) => {
     entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
   }, {threshold: 0.12});
   revealEls.forEach(el => io.observe(el));
- 
+
   /* NOTE: price and pack fields are placeholders — send the real prices
      and pack sizes and they'll be dropped in exactly where these are. */
   const items = [
-    {name:"Banana Bread", desc:"Moist banana bread, packed with rich banana flavor in every slice.", cats:["snacks"], img:"https://i.postimg.cc/Xv1WrmKT/Screenshot-2026-1227-020045.png", price:"₦4,000"},
+    {name:"Banana Bread", desc:"Moist banana bread, packed with rich banana flavor in every slice.", cats:["snacks"], img:"https://i.postimg.cc/3r1nFsMQ/Screenshot-2026-1227-020045.png", price:"₦4,000"},
     {name:"Milkshake", desc:"Thick, cold, and blended smooth — a sweet finish to any order.", cats:["sweets"], img:"https://i.postimg.cc/x8Y627jh/image.png", price:"₦4,000"},
-    {name:"Bread", desc:"Soft, fluffy loaf bread, baked fresh daily.", cats:["snacks"], img:"https://i.postimg.cc/3JjHXdF7/Screenshot-2026-1227-020109.png", price:"₦2,000"},
+    {name:"Bread", desc:"Soft, fluffy loaf bread, baked fresh daily.", cats:["snacks"], img:"https://i.postimg.cc/PxZ0q2Jc/Screenshot-2026-1227-020109.png", price:"₦2,000"},
+    {name:"Butter Bread", desc:"Soft butter bread, baked fresh daily.", cats:["snacks"], img:"https://i.postimg.cc/FRcwKD1v/Screenshot-2026-1227-020123.png", price:"₦4,000"},
     {name:"Coconut Milk Chin Chin", desc:"Crunchy coconut milk chin chin, made in a generous family pack.", cats:["snacks"], img:"https://i.postimg.cc/sgZ7Tmsv/image.png", price:"₦10,000", pack:"1000g"},
-    {name:"Chocolate Bread Rolls", desc:"Soft bread rolls filled with rich chocolate.", cats:["snacks"], img:"https://i.postimg.cc/Y0mS3M2V/Screenshot-2026-1227-020056.png", price:"₦3,000"},
+    {name:"Chocolate Bread Rolls", desc:"Soft bread rolls filled with rich chocolate.", cats:["snacks"], img:"https://i.postimg.cc/xCHBdtqr/Screenshot-2026-1227-020056.png", price:"₦3,000"},
     {name:"Sardine Bread Rolls", desc:"Savory bread rolls packed with seasoned sardine filling.", cats:["snacks"], img:"https://i.postimg.cc/LhF22mg6/image.png", price:"₦3,000"},
     {name:"Chocolate Ice Cream with Toppings", desc:"Creamy chocolate ice cream loaded with delicious toppings.", cats:["sweets"], img:"https://i.postimg.cc/PrH5gMWy/image.png", price:"₦7,000"},
     {name:"Oreos Ice Cream", desc:"Smooth ice cream blended with crushed Oreo cookies.", cats:["sweets"], img:"https://i.postimg.cc/BnX9k8Vv/image.png", price:"₦8,000", pack:"1 Litre"}
   ];
- 
+
   const grid = document.getElementById('menuGrid');
   function renderAll(){
     grid.innerHTML = '';
@@ -593,6 +601,7 @@
             <span class="price-tag">${item.price}</span>
             ${item.pack ? `<span class="pack-note">${item.pack}</span>` : ''}
           </div>
+          <a href="https://wa.me/2349022758497?text=${encodeURIComponent('Hello, I want ' + item.name + ' (' + item.price + ')')}" target="_blank" rel="noopener" class="btn btn-green" style="padding:10px 16px;">Order</a>
         </div>`;
       grid.appendChild(card);
     });
@@ -603,4 +612,3 @@
 </script>
 </body>
 </html>
- 
